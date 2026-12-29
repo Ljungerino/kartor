@@ -27,7 +27,7 @@ h1{font-size:22px;line-height:1.05;margin:0 6px 0 0;font-weight:700}
 #cmp{max-width:230px}
 @media(max-width:700px){header{padding:8px 10px;gap:8px}h1{width:100%;font-size:19px}.seg,.tools{width:100%}.seg button{flex:1;padding:0 6px}.tools>*{flex:1 1 40%;width:auto}#cmp{max-width:none}}
 </style>
-<header><h1>Map viewer</h1>
+<header><h1>Map viewer <small id="ver" style="display:inline;margin:0;font-size:14px;font-weight:400">v1</small></h1>
 <div class="seg" id="vw" role="group" aria-label="What to look at"><button id="vM" aria-pressed="true">Maps</button><button id="vE" aria-pressed="false">Fires and wars</button></div>
 <div id="evc"><div class="seg" role="group" aria-label="Fires or wars"><button id="kAll"></button><button id="kF"></button><button id="kW"></button></div><div class="seg" role="group" aria-label="Where"><button id="wAll"></button><button id="wS"></button><button id="wG"></button></div><button id="evp"></button><select id="evl" aria-label="Language"><option value="sv">Svenska</option><option value="en">English</option></select></div>
 <div class="seg" id="pl" role="group" aria-label="Which maps"><button data-p="both" aria-pressed="true">Both</button><button data-p="s" aria-pressed="false">Sweden</button><button data-p="g" aria-pressed="false">Gothenburg</button></div>
