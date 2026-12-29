@@ -4,7 +4,7 @@ Flip through 314 old maps in your browser and see how Sweden and Gothenburg chan
 
 **[Open the map viewer](https://ljungerino.github.io/kartor/)** - nothing to install.
 
-[![Gothenburg on a map from 1795, with the area that burned in 1794 marked in red and a list of fires and wars beside it](screenshot.jpg)](https://ljungerino.github.io/kartor/)
+[![The map viewer showing Göteborg in 1880, with the sidebar of pages and layers on the left, rulers with coordinates along the map, a floating toolbar below it and the map guide on the right](screenshot.jpg)](https://ljungerino.github.io/kartor/)
 
 *Gothenburg in 1795. The blocks marked in red burned down in 1794, and the mapmaker left them empty.*
 
