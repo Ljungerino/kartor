@@ -14,7 +14,9 @@ Flip through 314 old maps in your browser and see how Sweden and Gothenburg chan
 - **Zoom in.** Most maps stay sharp when you zoom, so you can read small place names.
 - **Line maps up.** 16 Sweden maps and 25 Gothenburg maps are placed on top of each other, so the same spot stays still while the years change. You can also compare two side by side.
 - **See the borders.** Today's border is drawn on the lined-up Sweden maps, and a small map shows which lands Sweden held each year.
-- **Explore fires and wars.** 135 events from 1281 to 2024, with links to the sources. Pick one from an overview map, or scroll through them in order. All but two are marked on an old map; the battles of Lützen and Poltava lie outside them.
+- **Explore fires and wars in Gothenburg and on the west coast.** 43 events from 1507 to 2024, with links to the sources. Pick one from an overview map of Gothenburg or the west coast, where each mark has a small title, or scroll through them in order.
+- **Aerial photos of Gothenburg.** Six years from 2015 to 2025, stacked on top of each other. Drag the time wheel to glide between years, show one year at a time, or compare two years with a divider. A button takes you to the same spot on the old maps.
+- **Old aerial photos.** 199 photos of Gothenburg from 1915 to 1980, from Swedish museum collections. They were taken at an angle, so they are shown as a gallery by decade, with search, the photographer, the museum and the licence.
 - **Understand the text.** Click a word on a map to get today's place name or a translation.
 
 The menus are mostly in English. The fires and wars are in Swedish and English.
@@ -31,12 +33,13 @@ The menus are mostly in English. The fires and wars are in Swedish and English.
 
 | Version | Link | What it has |
 | --- | --- | --- |
-| Newest | [kartor](https://ljungerino.github.io/kartor/) | Always the latest. Since v1: an overview map for choosing a fire or war, and Sweden and Gothenburg shown separately |
+| Newest | [kartor](https://ljungerino.github.io/kartor/) | Always the latest. Right now the same as v2 |
+| v2 | [kartor/v2](https://ljungerino.github.io/kartor/v2/) | Sweden and Gothenburg shown separately, aerial photos of Gothenburg 2015-2025, old aerial photos 1915-1980, and fires and wars in Gothenburg and on the west coast, chosen from an overview map with titles on the marks |
 | v1 | [kartor/v1](https://ljungerino.github.io/kartor/v1/) | 314 maps, deep zoom, border overlay, map guide, text translation, fires and wars |
 
 ## Where the maps come from
 
-[Wikimedia Commons](https://commons.wikimedia.org/), the [David Rumsey Map Collection](https://www.davidrumsey.com/), [Göteborgs stadsmuseum](https://samlingar.goteborgsstadsmuseum.se/) and Deutsche Fotothek.
+Maps: [Wikimedia Commons](https://commons.wikimedia.org/), the [David Rumsey Map Collection](https://www.davidrumsey.com/), [Göteborgs stadsmuseum](https://samlingar.goteborgsstadsmuseum.se/) and Deutsche Fotothek. Aerial photos: City of Gothenburg, open data (CC0). Old aerial photos: Göteborgs stadsmuseum, Vänersborgs museum, Bohusläns museum and other museums through [K-samsök](https://www.raa.se/hitta-information/k-samsok/); most are public domain, some CC BY or CC BY-NC-ND.
 
 Each map has its own licence, shown under the map in the viewer with a link to the original. Many are in the public domain, but some are not free for commercial use, such as those from David Rumsey (CC BY-NC-SA 3.0). Check the licence before you reuse a map.
 
