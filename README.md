@@ -14,7 +14,7 @@ Flip through 314 old maps in your browser and see how Sweden and Gothenburg chan
 - **Zoom in.** Most maps stay sharp when you zoom, so you can read small place names.
 - **Line maps up.** 16 Sweden maps and 25 Gothenburg maps are placed on top of each other, so the same spot stays still while the years change. You can also compare two side by side.
 - **See the borders.** Today's border is drawn on the lined-up Sweden maps, and a small map shows which lands Sweden held each year.
-- **Scroll through fires and wars.** 135 events from 1281 to 2024, with links to the sources. All but two are marked on an old map; the battles of Lützen and Poltava lie outside them.
+- **Explore fires and wars.** 135 events from 1281 to 2024, with links to the sources. Pick one from an overview map, or scroll through them in order. All but two are marked on an old map; the battles of Lützen and Poltava lie outside them.
 - **Understand the text.** Click a word on a map to get today's place name or a translation.
 
 The menus are mostly in English. The fires and wars are in Swedish and English.
@@ -31,7 +31,7 @@ The menus are mostly in English. The fires and wars are in Swedish and English.
 
 | Version | Link | What it has |
 | --- | --- | --- |
-| Newest | [kartor](https://ljungerino.github.io/kartor/) | Always the latest version |
+| Newest | [kartor](https://ljungerino.github.io/kartor/) | Always the latest. Since v1: an overview map for choosing a fire or war, and Sweden and Gothenburg shown separately |
 | v1 | [kartor/v1](https://ljungerino.github.io/kartor/v1/) | 314 maps, deep zoom, border overlay, map guide, text translation, fires and wars |
 
 ## Where the maps come from
