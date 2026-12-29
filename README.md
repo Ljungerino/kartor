@@ -17,9 +17,12 @@ Flip through 314 old maps in your browser and see how Sweden and Gothenburg chan
 - **Explore fires and wars in Gothenburg and on the west coast.** 43 events from 1507 to 2024, with links to the sources. Pick one from an overview map of Gothenburg or the west coast, where each mark has a small title, or scroll through them in order.
 - **Aerial photos of Gothenburg.** Six years from 2015 to 2025, stacked on top of each other. Drag the time wheel to glide between years, show one year at a time, or compare two years with a divider. A button takes you to the same spot on the old maps.
 - **Old aerial photos.** 199 photos of Gothenburg from 1915 to 1980, from Swedish museum collections. They were taken at an angle, so they are shown as a gallery by decade, with search, the photographer, the museum and the licence.
+- **Compare through a lens and draw.** Drag a box on a lined-up map to see another map, or another year of aerial photos, inside it. You can also draw your own notes on the map; they stay put when you zoom.
+- **Read the coordinates.** Rulers along the edges show latitude and longitude for the lined-up maps and the aerial photos.
+- **Find your way.** A sidebar holds the pages, a search and every map, event and photo grouped by century or decade. A floating toolbar holds zoom, full screen, text reading, play and dark or light mode, each with a keyboard shortcut. On phones the sidebar slides up from the bottom.
 - **Understand the text.** Click a word on a map to get today's place name or a translation.
 
-The menus are mostly in English. The fires and wars are in Swedish and English.
+The sidebar, toolbar and the fires and wars are in Swedish and English. Some map texts are only in English.
 
 ## Good to know
 
@@ -33,7 +36,8 @@ The menus are mostly in English. The fires and wars are in Swedish and English.
 
 | Version | Link | What it has |
 | --- | --- | --- |
-| Newest | [kartor](https://ljungerino.github.io/kartor/) | Always the latest. Right now the same as v2 |
+| Newest | [kartor](https://ljungerino.github.io/kartor/) | Always the latest. Right now the same as v3 |
+| v3 | [kartor/v3](https://ljungerino.github.io/kartor/v3/) | New design: a sidebar with pages, search and layers, a floating toolbar with a comparison lens and drawing, rulers with latitude and longitude, dark and light mode, a new photo viewer, and a panel that slides up on phones. Approximate years on old aerial photos are marked |
 | v2 | [kartor/v2](https://ljungerino.github.io/kartor/v2/) | Sweden and Gothenburg shown separately, aerial photos of Gothenburg 2015-2025, old aerial photos 1915-1980, and fires and wars in Gothenburg and on the west coast, chosen from an overview map with titles on the marks |
 | v1 | [kartor/v1](https://ljungerino.github.io/kartor/v1/) | 314 maps, deep zoom, border overlay, map guide, text translation, fires and wars |
 
