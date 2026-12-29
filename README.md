@@ -6,7 +6,7 @@ Flip through 314 old maps in your browser and see how Sweden and Gothenburg chan
 
 [![The map viewer showing Göteborg in 1880, with the sidebar of pages and layers on the left, rulers with coordinates along the map, a floating toolbar below it and the map guide on the right](screenshot.jpg)](https://ljungerino.github.io/kartor/)
 
-*Gothenburg in 1795. The blocks marked in red burned down in 1794, and the mapmaker left them empty.*
+*Gothenburg in 1880, with the pages and layers on the left, latitude and longitude along the edges, the toolbar below the map and the map guide on the right.*
 
 ## What you can do
 
