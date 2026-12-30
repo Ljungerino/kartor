@@ -22,7 +22,7 @@ Flip through 314 old maps in your browser and see how Sweden and Gothenburg chan
 - **Find your way.** A sidebar holds the pages, a search and every map, event and photo grouped by century or decade. A floating toolbar holds zoom, full screen, text reading, play and dark or light mode, each with a keyboard shortcut. On phones the sidebar slides up from the bottom.
 - **Understand the text.** Click a word on a map to get today's place name or a translation.
 
-The sidebar, toolbar and the fires and wars are in Swedish and English. Some map texts are only in English.
+Everything can be shown in Swedish or English with the SV/EN switch at the top of the sidebar. Old map titles in Latin, Dutch, French and other languages keep their original wording.
 
 ## Good to know
 
@@ -37,7 +37,7 @@ The sidebar, toolbar and the fires and wars are in Swedish and English. Some map
 | Version | Link | What it has |
 | --- | --- | --- |
 | Newest | [kartor](https://ljungerino.github.io/kartor/) | Always the latest. Right now the same as v3 |
-| v3 | [kartor/v3](https://ljungerino.github.io/kartor/v3/) | New design: a sidebar with pages, search and layers, a floating toolbar with a comparison lens and drawing, rulers with latitude and longitude, dark and light mode, a new photo viewer, and a panel that slides up on phones. Approximate years on old aerial photos are marked |
+| v3 | [kartor/v3](https://ljungerino.github.io/kartor/v3/) | New design: a sidebar with pages, search and layers, a floating toolbar with a comparison lens and drawing, rulers with latitude and longitude, dark and light mode, a new photo viewer, a panel that slides up on phones, and an SV/EN switch with everything translated into Swedish. Approximate years on old aerial photos are marked |
 | v2 | [kartor/v2](https://ljungerino.github.io/kartor/v2/) | Sweden and Gothenburg shown separately, aerial photos of Gothenburg 2015-2025, old aerial photos 1915-1980, and fires and wars in Gothenburg and on the west coast, chosen from an overview map with titles on the marks |
 | v1 | [kartor/v1](https://ljungerino.github.io/kartor/v1/) | 314 maps, deep zoom, border overlay, map guide, text translation, fires and wars |
 
